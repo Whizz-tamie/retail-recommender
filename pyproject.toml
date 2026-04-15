@@ -1,0 +1,19 @@
+[project]
+name = "retail-recommender"
+version = "0.1.0"
+description = "A FastAPI-based retail recommendation service using synthetic data and weighted item-to-item similarity."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.135.3",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "uvicorn>=0.44.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest-cov>=7.1.0",
+    "pytest-sugar>=1.1.1",
+]

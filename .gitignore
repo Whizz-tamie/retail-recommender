@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# --- Testing & Coverage ---
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+
+# --- Files ---
+data/
+*.csv
+*.log
+
+# --- IDEs / OS ---
+.DS_Store
+.vscode/
+.idea/
