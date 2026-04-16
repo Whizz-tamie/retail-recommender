@@ -62,7 +62,6 @@ def health_check():
     }
 
 @app.get("/recommend/{user_id}", tags=["Inference"])
-@app.get("/recommend/{user_id}", tags=["Inference"])
 def get_recommendations(user_id: str, k: int = Query(default=5, ge=1, le=20)):
     if reco_engine is None:
         raise HTTPException(status_code=503, detail="Engine unavailable")
